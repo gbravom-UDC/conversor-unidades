@@ -3,22 +3,18 @@ package src;
 public class ConversorUnidades {
 
     public double convertirKilometrosAMillas(double km) {
-        // Fórmula: km * 0.621371
-        throw new UnsupportedOperationException("Pendiente");
+        return km * 0.621371;
     }
 
     public double convertirCelsiusAFahrenheit(double c) {
-        // Fórmula: c * 9 / 5 + 32
-        throw new UnsupportedOperationException("Pendiente");
+        return (c * 9.0 / 5.0) + 32.0;
     }
 
     public double convertirKilogramosALibras(double kg) {
-        // Fórmula: kg * 2.20462
-        throw new UnsupportedOperationException("Pendiente");
+        return kg * 2.20462;
     }
 
     public double convertirCentimetrosAPulgadas(double cm) {
-        // Fórmula: cm / 2.54
-        throw new UnsupportedOperationException("Pendiente");
+        return cm / 2.54;
     }
 }
