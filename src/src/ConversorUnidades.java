@@ -13,7 +13,7 @@ public class ConversorUnidades {
     public double convertirKilogramosALibras(double kg) {
         return kg * 2.20462;
     }
-
+// Modulo 4: Centimetros a pulgadas
     public double convertirCentimetrosAPulgadas(double cm) {
         return cm / 2.54;
     }
