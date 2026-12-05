@@ -9,7 +9,7 @@ public class ConversorUnidades {
     public double convertirCelsiusAFahrenheit(double c) {
         return (c * 9.0 / 5.0) + 32.0;
     }
-
+// Modulo 3: Kilogramos a libras
     public double convertirKilogramosALibras(double kg) {
         return kg * 2.20462;
     }
